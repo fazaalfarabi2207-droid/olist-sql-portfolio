@@ -4,6 +4,7 @@ End-to-end SQL project on ~100,000 real, anonymized orders from **Olist**, a Bra
 The project covers the full analyst workflow in **T-SQL / SQL Server**: raw CSV import, data cleaning, a relational model with keys and constraints, documented data quality checks, reusable reporting views, and 20 business questions answered with SQL.
 
 **Author:** Faza Al-Farabi, Statistics, Universitas Syiah Kuala, fazaalfarabi2207@gmail.com, www.linkedin.com/in/faza-al-farabi-4537a4393
+
 **Tools:** Microsoft SQL Server 2017+ · SQL Server Management Studio (SSMS) · T-SQL
 
 ---
