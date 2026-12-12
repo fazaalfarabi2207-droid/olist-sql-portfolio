@@ -5,9 +5,30 @@ The project covers the full analyst workflow in **T-SQL / SQL Server**: raw CSV 
 
 **Author:** Faza Al-Farabi, Statistics, Universitas Syiah Kuala, fazaalfarabi2207@gmail.com, www.linkedin.com/in/faza-al-farabi-4537a4393
 
-**Tools:** Microsoft SQL Server 2017+ · SQL Server Management Studio (SSMS) · T-SQL
+**Tools:** Microsoft SQL Server 2017+ · SQL Server Management Studio (SSMS) · T-SQL · Apache ECharts (dashboard)
 
 ---
+
+## Interactive dashboard
+
+**[Open the live dashboard →](https://fazaalfarabi2207-droid.github.io/olist-sql-portfolio/)**
+
+[![Olist dashboard](images/dashboard/dashboard_sales.png)](https://fazaalfarabi2207-droid.github.io/olist-sql-portfolio/)
+
+Three pages built on the project's reporting views: **Sales overview** (revenue trend, revenue by state, top categories, payment methods), **Delivery & reviews** (review score by delivery timing, star-rating mix, late-delivery rate by month, service level by state) and **Customers & sellers** (RFM segments, seller concentration, supply vs demand by state, category 80/20 curve). Filter by period and customer state (or click a state on the map), switch any card between chart and table, and use light or dark mode. Every card subtitle is recalculated for the current filter.
+
+<details>
+<summary>More screenshots</summary>
+
+![Delivery & reviews](images/dashboard/dashboard_delivery.png)
+
+![Customers & sellers](images/dashboard/dashboard_customers.png)
+
+![Dark mode](images/dashboard/dashboard_sales_dark.png)
+
+</details>
+
+The dashboard is a static page in [`docs/`](docs/index.html) (HTML, CSS and [Apache ECharts](https://echarts.apache.org/)), published with GitHub Pages. Its data file holds pre-aggregated tables built with the same definitions as the reporting views in `sql/06`, so every headline number matches the SQL analysis.
 
 ## Business questions
 
@@ -188,9 +209,12 @@ olist-sql-portfolio/
 ├── HOW_TO_RUN.md              step-by-step guide (Bahasa Indonesia)
 ├── sql/                       00 → 10, run in order
 ├── docs/
+│   ├── index.html             interactive dashboard (GitHub Pages)
+│   ├── assets/                dashboard code, styles and pre-aggregated data
+│   ├── preview.png            link-preview image
 │   ├── data_dictionary.md
 │   └── data_quality_report.md
-├── images/                    charts used in this README
+├── images/                    charts used in this README (dashboard/ = dashboard screenshots)
 └── data/README.md             where to download the CSV files (not committed)
 ```
 
